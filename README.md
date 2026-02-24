@@ -18,14 +18,6 @@ Designed for **educational purposes** to learn networking, scanning, and Python 
 
 ---
 
-## Screenshot 🖼️
-
-Below is an example of the scanner running (replace with your own screenshot):
-
-![Port Scanner Demo](https://via.placeholder.com/600x300.png?text=Port+Scanner+Demo)
-
----
-
 ## Installation 💻
 
 1. Clone the repository:
@@ -75,7 +67,7 @@ python scanner.py -t 127.0.0.1 -s 8080 -e 8080
 ## Output 📄
 
 * Prints open ports in terminal
-* Saves results locally to `scan_results.txt` (not included in GitHub)
+* Saves results locally to `scan_results.txt` 
 
 Example:
 
