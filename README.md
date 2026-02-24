@@ -108,9 +108,5 @@ Unauthorized scanning is illegal and may result in severe consequences.
 * Focused on Web Security, IDOR & Recon
 * Building security tools with Python
 
-[GitHub Profile](https://github.com/navyayadav987)
-
-````
-
----
+[GitHub Profile] (https://github.com/navyayadav987)
 
