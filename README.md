@@ -1,5 +1,7 @@
 # Python Multi-threaded Port Scanner 🖥️🔍
 
+[![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)](https://www.python.org/)
+
 A **simple, fast, multi-threaded TCP port scanner** built in Python.  
 Designed for **educational purposes** to learn networking, scanning, and Python scripting.
 
@@ -10,9 +12,17 @@ Designed for **educational purposes** to learn networking, scanning, and Python 
 - Scan a range of ports on any target IP  
 - Multi-threaded scanning for faster results  
 - Command-line interface using `argparse`  
-- Saves open ports to a file (`scan_results.txt`)  
+- Saves open ports to a file (`scan_results.txt`) locally  
 - Validates port range input  
 - Modular and professional Python structure  
+
+---
+
+## Screenshot 🖼️
+
+Below is an example of the scanner running (replace with your own screenshot):
+
+![Port Scanner Demo](https://via.placeholder.com/600x300.png?text=Port+Scanner+Demo)
 
 ---
 
@@ -21,7 +31,7 @@ Designed for **educational purposes** to learn networking, scanning, and Python 
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/port-scanner.git
+git clone https://github.com/navyayadav987/port-scanner.git
 ````
 
 2. Navigate to the project folder:
@@ -46,7 +56,7 @@ Run the scanner from the terminal:
 python scanner.py -t <target_ip> -s <start_port> -e <end_port>
 ```
 
-### Example:
+### Examples
 
 Scan ports 1–100 on localhost:
 
@@ -65,7 +75,7 @@ python scanner.py -t 127.0.0.1 -s 8080 -e 8080
 ## Output 📄
 
 * Prints open ports in terminal
-* Saves results to `scan_results.txt`
+* Saves results locally to `scan_results.txt` (not included in GitHub)
 
 Example:
 
@@ -108,4 +118,7 @@ Unauthorized scanning is illegal and may result in severe consequences.
 
 [GitHub Profile](https://github.com/navyayadav987)
 
+````
+
+---
 
